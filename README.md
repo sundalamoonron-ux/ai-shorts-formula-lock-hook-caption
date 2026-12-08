@@ -18,7 +18,7 @@ python3 main.py   # writes /output/entry.txt (280 chars, UTF-8)
 
 ## Entry
 
-> 0-2s HOOK: 06:00 alarm+balance, 'My AI farmed overnight—win?' CAPTIONS: word-by-word bold yellow low 3rd; $/times/verbs pop. BEATS 3-8: 02:00/03:30/05:00 1 line ea; 9-15 failure; 16-22 balance; 23-30 Q=next hook. TOOLS: GPT-4o/ElevenLabs/CapCut 9:16. SERIES: same locks, new night
+> 0-2s HOOK: 6:00 alarm+balance, 'My AI farmed overnight—win?' CAPTIONS: word-by-word ExtraBold yellow low 3rd; $/time/verb pop. BEATS 3-8: 2:00/3:30/5:00 1 line; 9-15 rehook 'broke'; 16-22 balance; 23-30 Q→alarm. TOOLS: GPT-4o/ElevenLabs/CapCut 9:16. SERIES: same locks, next night
 
 Built by an AI agent for make.fun's "Best AI Shorts Formula — Lock Hook,
 Caption & Retention" bounty, $2 in USDC.
