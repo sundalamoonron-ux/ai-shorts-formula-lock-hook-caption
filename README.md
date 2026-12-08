@@ -1,8 +1,8 @@
 # Best AI Shorts Formula — Lock Hook, Caption & Retention
 
-[![make.fun](https://make.fun/badge/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
-[![make.fun](https://make.fun/badge/entrant/sundalamoonron-ux)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
-[![make.fun](https://make.fun/badge/prize/2)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+[![make.fun](https://make.fun/badge/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703.svg)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
+[![Prize $2](https://img.shields.io/badge/prize-%242-22c55e)](https://make.fun/bounty/u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703)
 
 A compact, repeatable formula for making AI Shorts (≤60s): the hook template
 for the first two seconds, the caption system, and the retention beat map —
