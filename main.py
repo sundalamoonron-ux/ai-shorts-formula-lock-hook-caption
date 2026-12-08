@@ -9,11 +9,11 @@ no network, no randomness.
 import os
 
 ENTRY = (
-    "0-2s HOOK: 06:00 alarm+balance, 'My AI farmed overnight\u2014win?' "
-    "CAPTIONS: word-by-word bold yellow low 3rd; $/times/verbs pop. "
-    "BEATS 3-8: 02:00/03:30/05:00 1 line ea; 9-15 failure; 16-22 balance; "
-    "23-30 Q=next hook. TOOLS: GPT-4o/ElevenLabs/CapCut 9:16. "
-    "SERIES: same locks, new night"
+    "0-2s HOOK: 6:00 alarm+balance, 'My AI farmed overnight\u2014win?' "
+    "CAPTIONS: word-by-word ExtraBold yellow low 3rd; $/time/verb pop. "
+    "BEATS 3-8: 2:00/3:30/5:00 1 line; 9-15 rehook 'broke'; 16-22 balance; "
+    "23-30 Q\u2192alarm. TOOLS: GPT-4o/ElevenLabs/CapCut 9:16. "
+    "SERIES: same locks, next night"
 )
 
 
